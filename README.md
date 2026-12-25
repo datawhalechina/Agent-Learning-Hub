@@ -341,6 +341,7 @@ Agent 领域变化很快。当前更值得投入的不是老式“角色扮演�
 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 系统化入门课程。 |
 | [jjyaoao/HelloAgents](https://github.com/jjyaoao/HelloAgents) | 基于 OpenAI 原生 API 的生产级多智能体框架，覆盖 ToolResponse、上下文工程、会话持久化、子代理、TraceLogger 等。 |
 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript 写的 AI agent toolkit，含 pi-coding-agent CLI、pi-agent-core 运行时、pi-ai（统一多提供商 LLM API）、pi-tui（终端 UI 库），支持 Slack 机器人和 vLLM pods。 |
+| [lewis-hue/citation-integrity-benchmark-2026](https://github.com/lewis-hue/citation-integrity-benchmark-2026) | MIT 开源引文核验基准数据集与零依赖评估器，通过 Crossref/OpenAlex 实时检测 research agent 的 DOI 幻觉与作者年份漂移，适合 Stage 7 agent 评测实战。 |
 
 ### Thoughtful Blogs
 
